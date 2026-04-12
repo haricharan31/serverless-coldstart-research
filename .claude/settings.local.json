@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python3:*)",
+      "Bash(/home/hari-charan/serverless-coldstart-research/.venv/bin/pip install:*)",
+      "Bash(sudo apt:*)",
+      "Bash(pip3 install:*)",
+      "Bash(ls results/baseline_data/*.csv)",
+      "Bash(ls graphs/*.png)",
+      "Bash(/home/hari-charan/serverless-coldstart-research/.venv/bin/python --version)",
+      "Bash(mkdir -p /home/hari-charan/serverless-coldstart-research/tests)",
+      "Bash(touch /home/hari-charan/serverless-coldstart-research/tests/__init__.py)",
+      "Bash(touch /home/hari-charan/serverless-coldstart-research/controller/__init__.py)",
+      "Bash(pytest tests/ -v)"
+    ]
+  }
+}
