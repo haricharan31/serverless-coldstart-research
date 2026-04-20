@@ -12,7 +12,8 @@
       "Bash(mkdir -p /home/hari-charan/serverless-coldstart-research/tests)",
       "Bash(touch /home/hari-charan/serverless-coldstart-research/tests/__init__.py)",
       "Bash(touch /home/hari-charan/serverless-coldstart-research/controller/__init__.py)",
-      "Bash(pytest tests/ -v)"
+      "Bash(pytest tests/ -v)",
+      "Bash(git:*)"
     ]
   }
 }
